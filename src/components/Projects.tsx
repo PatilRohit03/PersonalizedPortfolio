@@ -38,9 +38,9 @@ const projects: Project[] = [
       'https://images.pexels.com/photos/1181352/pexels-photo-1181352.jpeg?auto=compress&cs=tinysrgb&w=600',
   },
   {
-    title: 'AI-Powered Movie Recommendation Bot',
+    title: 'Smart Movie Recommendation Bot',
     description:
-      'A conversational AI system built with Streamlit and TMDB API for personalized movie recommendations. Uses fuzzy matching and NLP to enhance user interaction and recommendation accuracy.',
+      'An AI-driven movie recommendation bot using TMDb, IMDb hybrid scoring, genre detection, and OTT platform mapping to recommend the highest-quality movies across 10+ global industries.',
     tech: ['Python', 'Streamlit', 'TMDB API', 'FuzzyWuzzy'],
     github: 'https://github.com/PatilRohit03/Movie-Recommendation-Bot',
     image:
