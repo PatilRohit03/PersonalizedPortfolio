@@ -12,12 +12,12 @@ export default function Hero() {
           I build things for the web.
         </h3>
         <p className="max-w-xl text-lg text-slate leading-relaxed mb-12">
-         I am a curious mind blending code and intelligence — developing web and AI-driven projects
-          that connect innovation with real-world impact and 3rd year CSE-AIML student at{ } 
-          <a href="#" className="text-green hover:underline">
-            Jain university
+          I am an AI & web developer blending code and intelligence to build scalable, real-world solutions. 
+          As a final-year CSE-AIML student at{' '}
+          <a href="https://www.jainuniversity.ac.in/" target="_blank" rel="noopener noreferrer" className="text-green hover:underline">
+            Jain University
           </a>
-          .
+          , I am eager to bring my expertise in full-stack development and machine learning to the tech industry.
         </p>
         <a
           href="#contact"

@@ -11,49 +11,40 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: 'Smart Health Connect',
+    title: 'Smart Road & Civic System',
     description:
-      'A 24-hour hackathon full-stack healthcare platform integrating AI, mapping, and pharmacy services. Built with FastAPI, Flask, Next.js, and MongoDB Atlas, featuring an AI symptom chatbot (Gemini API), OCR-based prescription scanning, hospital locator, and real-time medicine price comparison.',
-    tech: ['FastAPI', 'Next.js', 'Flask', 'MongoDB', 'Gemini API', 'OCR'],
-    github: 'https://github.com/PatilRohit03/smart-health',
+      'An advanced, enterprise-grade civic administration platform engineered as a Collaborative Multi-Agent AI Framework to manage the entire lifecycle of a road hazard—from crowd-sourced detection to automatic government escalation.',
+    tech: ['YOLOv8', 'Gemini AI', 'Python', 'Computer Vision'],
+    github: 'https://github.com/PatilRohit03/SmartRoad-and-civic-system',
     image:
-      'https://images.pexels.com/photos/8460157/pexels-photo-8460157.jpeg?auto=compress&cs=tinysrgb&w=600',
+      'images/smart-road.png',
   },
   {
-    title: 'Breathe Smart',
+    title: 'Secure Enterprise Knowledge Assistant',
     description:
-      'A full-stack hackathon project for real-time air quality monitoring and citizen–government engagement. Built using Python (Flask) and React (Vite) with MySQL for data storage. Features include role-based authentication, AQI dashboard, and rewards system with CI/CD via GitHub Actions.',
-    tech: ['Flask', 'React', 'Vite', 'MySQL', 'GitHub Actions'],
-    github: 'https://github.com/PatilRohit03/breathresmart-aiml-part',
+      'An AI-powered enterprise knowledge retrieval platform that enables secure querying across PDFs, CSVs, JSON logs, and structured enterprise datasets using Retrieval-Augmented Generation (RAG).',
+    tech: ['Python', 'FastAPI', 'Streamlit', 'FAISS', 'RAG'],
+    github: 'https://github.com/PatilRohit03/Secure-Enterprise-Knowledge-Assistant',
     image:
-      'https://images.pexels.com/photos/3183186/pexels-photo-3183186.jpeg?auto=compress&cs=tinysrgb&w=600',
+      'images/secure-enterprise.png',
   },
   {
-    title: 'Real-Time Object Detection using YOLOv4',
+    title: 'Store Intelligence System',
     description:
-      'An object detection system using YOLOv4 and OpenCV capable of recognizing over 80 object classes in real time. Focused on performance optimization and model integration for live video inference.',
-    tech: ['YOLOv4', 'OpenCV', 'Python', 'TensorFlow'],
-    github: 'https://github.com/PatilRohit03/Object-Detection-YOLOv4',
+      'An end-to-end retail analytics platform that converts raw CCTV footage into structured behavioral events and real-time store intelligence, tracking visitors and computing dwell times.',
+    tech: ['Python', 'Computer Vision', 'Data Analytics'],
+    github: 'https://github.com/PatilRohit03/customer-is-god',
     image:
-      'https://images.pexels.com/photos/1181352/pexels-photo-1181352.jpeg?auto=compress&cs=tinysrgb&w=600',
+      'images/store-intelligence.png',
   },
   {
-    title: 'Smart Movie Recommendation Bot',
+    title: 'Jan Suvidha Portal',
     description:
-      'An AI-driven movie recommendation bot using TMDb, IMDb hybrid scoring, genre detection, and OTT platform mapping to recommend the highest-quality movies across 10+ global industries.',
-    tech: ['Python', 'Streamlit', 'TMDB API', 'FuzzyWuzzy'],
-    github: 'https://github.com/PatilRohit03/Movie-Recommendation-Bot',
+      'A Django-based web application to help rural citizens easily discover government welfare schemes they are eligible for. It features a conversational, AI-driven questionnaire using Google Gemini.',
+    tech: ['Django', 'Python', 'MongoDB', 'Gemini AI'],
+    github: 'https://github.com/PatilRohit03/jan-suvidha-portal',
     image:
-      'https://images.pexels.com/photos/7991372/pexels-photo-7991372.jpeg?auto=compress&cs=tinysrgb&w=600',
-  },
-  {
-    title: 'Dog & Human Emotion Detection Systems',
-    description:
-      'Developed real-time emotion recognition systems using CNNs and OpenCV — Dog emotion via YOLOv4 + CNN and Human emotion via Haar Cascade + CNN. Enables emotion-based response and visual analytics.',
-    tech: ['CNN', 'OpenCV', 'YOLOv4', 'Python', 'TensorFlow'],
-    github: 'https://github.com/PatilRohit03/dog_emotions',
-    image:
-      'https://images.pexels.com/photos/4587997/pexels-photo-4587997.jpeg?auto=compress&cs=tinysrgb&w=600',
+      'images/jan-suvidha.png',
   },
 ];
 
@@ -72,9 +63,8 @@ export default function Projects() {
         {projects.map((project, index) => (
           <div
             key={project.title}
-            className={`relative grid md:grid-cols-12 gap-4 items-center group ${
-              index % 2 === 0 ? '' : 'md:direction-rtl'
-            }`}
+            className={`relative grid md:grid-cols-12 gap-4 items-center group ${index % 2 === 0 ? '' : 'md:direction-rtl'
+              }`}
           >
             <div className="md:col-span-7 relative z-10">
               <div className="block relative overflow-hidden rounded">
@@ -82,7 +72,7 @@ export default function Projects() {
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-auto rounded mix-blend-multiply grayscale contrast-100 transition-all duration-300 group-hover:mix-blend-normal group-hover:grayscale-0"
+                    className="w-full aspect-video object-cover rounded mix-blend-multiply grayscale contrast-100 transition-all duration-300 group-hover:mix-blend-normal group-hover:grayscale-0"
                   />
                   <div className="absolute inset-0 bg-green/30 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-0" />
                 </div>
@@ -90,11 +80,10 @@ export default function Projects() {
             </div>
 
             <div
-              className={`md:col-span-5 md:row-start-1 ${
-                index % 2 === 0
-                  ? 'md:col-start-7 md:text-right'
-                  : 'md:col-start-1 md:text-left'
-              }`}
+              className={`md:col-span-5 md:row-start-1 ${index % 2 === 0
+                ? 'md:col-start-7 md:text-right'
+                : 'md:col-start-1 md:text-left'
+                }`}
             >
               <p className="font-mono text-green text-sm mb-2">
                 Featured Project
@@ -108,9 +97,8 @@ export default function Projects() {
               </div>
 
               <ul
-                className={`flex flex-wrap gap-3 font-mono text-sm text-slate mb-4 ${
-                  index % 2 === 0 ? 'md:justify-end' : 'md:justify-start'
-                }`}
+                className={`flex flex-wrap gap-3 font-mono text-sm text-slate mb-4 ${index % 2 === 0 ? 'md:justify-end' : 'md:justify-start'
+                  }`}
               >
                 {project.tech.map((tech) => (
                   <li key={tech}>{tech}</li>
@@ -118,9 +106,8 @@ export default function Projects() {
               </ul>
 
               <div
-                className={`flex gap-4 ${
-                  index % 2 === 0 ? 'md:justify-end' : 'md:justify-start'
-                }`}
+                className={`flex gap-4 ${index % 2 === 0 ? 'md:justify-end' : 'md:justify-start'
+                  }`}
               >
                 {project.github && (
                   <a

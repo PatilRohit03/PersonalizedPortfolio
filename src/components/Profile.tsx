@@ -16,30 +16,29 @@ export default function About() {
         {/* ---- Text Section ---- */}
         <div className="md:col-span-2 space-y-4 text-lg text-slate leading-relaxed">
           <p>
-            Hello! My name is <span className="text-green font-semibold">Rohit Kumar Patil</span> and I enjoy creating
-            intelligent digital experiences that live on the internet. My
-            journey into development began with curiosity about how technology
-            can think, learn, and interact with people — which led me to pursue
+            Hello! My name is <span className="text-green font-semibold">Rohit Kumar Patil</span> and I specialize in creating
+            intelligent, data-driven applications that solve real-world problems. My
+            journey into development began with a deep curiosity about artificial intelligence —
+            which led me to pursue a degree in
             <span className="text-green"> Computer Science (AI & ML)</span> at Jain University.
           </p>
           <p>
-            Fast-forward to today, I’ve built AI-powered and full-stack projects
-            ranging from real-time health monitoring systems to interactive web
-            platforms. My main focus these days is building accessible,
-            human-centered products that combine machine intelligence with
-            modern web technologies.
+            Now in my final year and ready to enter the industry, my recent work spans enterprise-grade RAG systems,
+            multi-agent AI frameworks, and scalable full-stack web platforms. I am passionate about bridging the gap
+            between advanced machine learning concepts and human-centered, accessible products.
           </p>
           <p>Here are a few technologies I’ve been working with recently:</p>
 
           <ul className="grid grid-cols-2 gap-2 mt-4 font-mono text-sm">
             {[
-              'Python & JavaScript (ES6+)',
-              'React, Next.js & Vite',
-              'Node.js, Express.js & Django',
-              'FastAPI, Flask & LangChain',
-              'MongoDB, MySQL & REST APIs',
-              'Tailwind CSS & TypeScript',
-              'AWS & Docker',
+              'Python (Advanced)',
+              'Django & FastAPI',
+              'Streamlit & Flask',
+              'LangChain, FAISS & RAG',
+              'YOLOv8 & Computer Vision',
+              'Gemini API & LLMs',
+              'MongoDB & MySQL',
+              'Docker & GitHub Actions',
             ].map((tech) => (
               <li key={tech} className="flex items-start">
                 <span className="text-green mr-2">▹</span>
@@ -58,7 +57,7 @@ export default function About() {
             style={{ perspective: 1000 }}
           >
             <img
-              src="/images/rohit.jpg"
+              src="/images/rohit.jpeg"
               alt="Rohit Kumar Patil"
               className="rounded-lg border-2 border-green shadow-lg grayscale contrast-100 hover:grayscale-0 hover:shadow-[0_0_25px_#64ffda] transition-all duration-300 ease-in-out object-cover w-64 h-80"
             />
